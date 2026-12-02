@@ -1,0 +1,12 @@
+20x20 cells, one row per state, frames left to right
+row 0: idle (11 frames)
+row 1: walk (4 frames)
+row 2: happy (7 frames)
+row 3: sleep (4 frames)
+row 4: held (4 frames)
+row 5: fall (2 frames)
+row 6: thinking (6 frames)
+row 7: listening (4 frames)
+row 8: speaking (6 frames)
+row 9: training (8 frames)
+row 10: error (6 frames)
