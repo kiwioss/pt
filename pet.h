@@ -5,17 +5,17 @@
 
 typedef enum {
     idle,
-    walking,
+    walk,
     happy,
     held,
     listen,
     sleep,
-    held,
     fall,
     error,
     speak,
     train,
-    think
+    think,
+    stateCount,
 } State;
 
 typedef struct {
@@ -31,5 +31,8 @@ typedef struct {
     float trust; //short term not useful
 } Pet;
 
+void updatePet(Pet *pet, float delta);  //declaration only
+
+void drawPet(Pet *pet);
 
 #endif
